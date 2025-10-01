@@ -6,12 +6,12 @@ export default function Services() {
     {
       title: "Projetos de Engenharia e Detalhamentos",
       description: "Desenvolvimento completo de projetos estruturais, instalações e detalhamentos técnicos com precisão e conformidade normativa.",
-      image: "https://readdy.ai/api/search-image?query=Technical%20engineering%20blueprints%20and%20CAD%20drawings%20on%20modern%20computer%20screens%2C%20detailed%20architectural%20plans%2C%20structural%20engineering%20diagrams%2C%20professional%20design%20software%20interface%2C%20clean%20workspace%20with%20technical%20drawings%2C%20precision%20and%20accuracy%2C%20modern%20engineering%20office%20environment&width=500&height=400&seq=service-engineering&orientation=landscape"
+      image: "https://static.readdy.ai/image/35b52df4cd8aaeb25f067084adbd6a29/75faddc2314ae12691576c30003bc785.png"
     },
     {
       title: "Modelagem 3D",
       description: "Criação de modelos tridimensionais detalhados que permitem visualização completa e análise aprofundada de cada elemento do projeto.",
-      image: "https://readdy.ai/api/search-image?query=Advanced%203D%20modeling%20software%20on%20high-resolution%20monitors%2C%20complex%20architectural%203D%20models%2C%20wireframe%20and%20solid%20modeling%2C%20professional%20CAD%20workstation%2C%20detailed%20building%20information%20modeling%20BIM%2C%20modern%20software%20interface%2C%20technical%20precision%20and%20detail&width=500&height=400&seq=service-3d-modeling&orientation=landscape"
+      image: "https://static.readdy.ai/image/35b52df4cd8aaeb25f067084adbd6a29/0c8b81af0cd90ad8b36b98551caa4292.png"
     },
     {
       title: "Renders Hiper-realistas",

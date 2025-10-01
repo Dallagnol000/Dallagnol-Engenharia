@@ -14,7 +14,7 @@ export default function Hero() {
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: `url('https://static.readdy.ai/image/35b52df4cd8aaeb25f067084adbd6a29/3ae73c0a8dbea03fb36daa97e7231ff6.jfif')`
+          backgroundImage: `url('https://readdy.ai/api/search-image?query=Professional%20civil%20engineering%20workspace%20with%20architectural%20blueprints%20technical%20drawings%20construction%20plans%20on%20modern%20desk%20with%20engineering%20tools%20calculator%20ruler%20and%20laptop%20showing%20structural%20design%20software%20clean%20organized%20workspace%20with%20natural%20lighting%20highlighting%20precision%20and%20technical%20expertise%20in%20construction%20industry&width=1920&height=1080&seq=hero-bg-002&orientation=landscape')`
         }}
       >
         <div className="absolute inset-0 bg-gray-900/60"></div>
